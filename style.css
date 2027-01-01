@@ -494,6 +494,64 @@ body, p, button {
 }
 }
 
+/* offering packages */
+#packages {
+    width: 100%;
+    padding: 70px 0;
+    background: #efefef;
+}
+.package-box {
+    width: 80%;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+}
+.single-package {
+    flex-basis: 23%;
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 25px 20px;
+    box-shadow: 0 5px 15px rgba(11, 64, 88, 0.12);
+    border-top: 5px solid #0D7796;
+    transition: transform 0.3s ease;
+}
+.single-package:hover {
+    transform: translateY(-7px);
+}
+.single-package h3 {
+    color: #0B4058;
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+.single-package hr {
+    border: 0;
+    height: 2px;
+    background: #0D7796;
+    width: 50%;
+    margin: 10px auto 15px;
+}
+.single-package ul {
+    list-style: none;
+    padding: 0;
+}
+.single-package ul li {
+    font-size: 14px;
+    color: #333;
+    padding: 7px 0;
+    border-bottom: 1px solid #f0f0f0;
+    line-height: 1.4;
+}
+.single-package ul li:last-child {
+    border-bottom: none;
+}
+@media screen and (max-width: 770px) {
+    .single-package {
+        flex-basis: 100%;
+    }
+}
 
 /*--footer--*/
 
